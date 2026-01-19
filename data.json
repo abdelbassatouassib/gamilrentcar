@@ -1,0 +1,228 @@
+{
+  "vehicles": [
+    {
+      "id": "v1",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": 2023,
+      "plate": "AA-123-BB",
+      "type": "Berline",
+      "fuel": "Hybride",
+      "transmission": "Automatique",
+      "pricePerDay": 400,
+      "seats": 5,
+      "mileage": 15000,
+      "status": "Disponible",
+      "lastMaintenance": "2023-10-01",
+      "description": "Une voiture fiable et économique pour vos trajets urbains.",
+      "features": [
+        "Climatisation",
+        "Bluetooth",
+        "Caméra de recul"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&q=80&w=800",
+      "location": "Casablanca"
+    },
+    {
+      "id": "v2",
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": 2022,
+      "plate": "CC-456-DD",
+      "type": "SUV",
+      "fuel": "Diesel",
+      "transmission": "Automatique",
+      "pricePerDay": 650,
+      "seats": 7,
+      "mileage": 22000,
+      "status": "Réservé",
+      "lastMaintenance": "2023-11-15",
+      "description": "Le SUV idéal pour les voyages en famille avec un grand confort.",
+      "features": [
+        "Toit ouvrant",
+        "GPS Intégré",
+        "Aide au parking"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=800",
+      "location": "Marrakech"
+    },
+    {
+      "id": "v3",
+      "brand": "Dacia",
+      "model": "Logan",
+      "year": 2021,
+      "plate": "EE-789-FF",
+      "type": "Berline",
+      "fuel": "Diesel",
+      "transmission": "Manuelle",
+      "pricePerDay": 300,
+      "seats": 5,
+      "mileage": 45000,
+      "status": "Disponible",
+      "lastMaintenance": "2023-09-20",
+      "description": "Robuste et économique, parfait pour les longs trajets.",
+      "features": [
+        "Climatisation",
+        "Radio MP3",
+        "Prise USB"
+      ],
+      "imageUrl": "https://irhassecar.ma/wp-content/uploads/2025/09/Dacia-Logan-Gris-Nardo-model-2025.webp",
+      "location": "Tanger"
+    },
+    {
+      "id": "v4",
+      "brand": "Range Rover",
+      "model": "Evoque",
+      "year": 2023,
+      "plate": "GG-001-HH",
+      "type": "SUV",
+      "fuel": "Essence",
+      "transmission": "Automatique",
+      "pricePerDay": 1200,
+      "seats": 5,
+      "mileage": 5000,
+      "status": "Disponible",
+      "lastMaintenance": "2024-01-10",
+      "description": "Le luxe et l'élégance combinés dans un SUV compact.",
+      "features": [
+        "Cuir Premium",
+        "Système Son Meridian",
+        "AWD"
+      ],
+      "imageUrl": "https://autohub.ma/wp-content/uploads/2024/06/land-rover-range-rover-maroc-evoque.webp",
+      "location": "Rabat"
+    },
+    {
+      "id": "v-1768819437211",
+      "brand": "peugeot",
+      "model": "205",
+      "plate": "B-14",
+      "year": 2025,
+      "pricePerDay": 150,
+      "type": "Berline",
+      "fuel": "Diesel",
+      "transmission": "Manuelle",
+      "seats": 5,
+      "location": "Casablanca",
+      "imageUrl": "https://cdn.prod.website-files.com/637dd83cd93444d7a965962c/63d7ee8dd5d1ede27911ed9d_Capture%2520d%25E2%2580%2599e%25CC%2581cran%25202021-11-18%2520a%25CC%2580%252010.14.29.png",
+      "mileage": 0,
+      "status": "Disponible",
+      "lastMaintenance": "2026-01-19",
+      "description": "Nouveau véhicule",
+      "features": []
+    }
+  ],
+  "clients": [
+    {
+      "id": "c1",
+      "firstName": "Ahmed",
+      "lastName": "Yassini",
+      "email": "ahmed@example.com",
+      "phone": "0661234567",
+      "address": "Anfa, Casablanca",
+      "licenseNumber": "12/345678",
+      "age": 35,
+      "type": "Premium"
+    },
+    {
+      "id": "c2",
+      "firstName": "Sara",
+      "lastName": "Mansouri",
+      "email": "sara@example.com",
+      "phone": "0667654321",
+      "address": "Gueliz, Marrakech",
+      "licenseNumber": "98/765432",
+      "age": 28,
+      "type": "Standard"
+    },
+    {
+      "id": "guest-1768819182487",
+      "firstName": "aaaa",
+      "lastName": "aaaa",
+      "email": "aaaaa",
+      "phone": "aaaa",
+      "licenseNumber": "aaaaa",
+      "address": "N/A",
+      "age": 25,
+      "type": "Standard"
+    },
+    {
+      "id": "guest-1768823334792",
+      "firstName": "sdd",
+      "lastName": "ddd",
+      "email": "ddd",
+      "phone": "dddd",
+      "licenseNumber": "ddd",
+      "address": "N/A",
+      "age": 25,
+      "type": "Standard"
+    },
+    {
+      "id": "guest-1768836877469",
+      "firstName": "aaaa",
+      "lastName": "vvvv",
+      "email": "ffffffffffff",
+      "phone": "sdfsdf",
+      "licenseNumber": "21315451",
+      "address": "N/A",
+      "age": null,
+      "type": "Standard"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "RES-5HOC2HJF8",
+      "clientId": "guest-1768819182487",
+      "vehicleId": "v2",
+      "startDate": "2026-01-20",
+      "endDate": "2026-01-24",
+      "totalPrice": 2600,
+      "status": "Confirmée",
+      "pickupLocation": "Casablanca",
+      "destination": "Aéroport Mohammed V (Casablanca)",
+      "createdAt": "2026-01-19T10:39:42.504Z"
+    },
+    {
+      "id": "RES-JME6VOHJI",
+      "clientId": "guest-1768823334792",
+      "vehicleId": "v1",
+      "startDate": "2026-01-21",
+      "endDate": "2026-01-25",
+      "totalPrice": 1600,
+      "status": "En attente",
+      "pickupLocation": "Agadir",
+      "destination": "Aéroport Agadir-Al Massira",
+      "createdAt": "2026-01-19T11:48:54.805Z"
+    },
+    {
+      "id": "RES-VO9NK4LMG",
+      "clientId": "guest-1768836877469",
+      "vehicleId": "v-1768819437211",
+      "startDate": "2026-01-20",
+      "endDate": "2026-01-31",
+      "totalPrice": 1650,
+      "status": "En attente",
+      "pickupLocation": "",
+      "destination": "",
+      "createdAt": "2026-01-19T15:34:37.493Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "description": "Vidange Toyota Corolla",
+      "amount": 600,
+      "date": "2023-12-15",
+      "category": "Véhicule",
+      "vehicleId": "v1"
+    },
+    {
+      "id": "e2",
+      "description": "Lavage SUV Peugeot",
+      "amount": 100,
+      "date": "2024-01-05",
+      "category": "Véhicule",
+      "vehicleId": "v2"
+    }
+  ]
+}

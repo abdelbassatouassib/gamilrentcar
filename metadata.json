@@ -1,0 +1,9 @@
+
+{
+  "name": "Gamil Rent Car - Client & Admin Portal",
+  "description": "Une plateforme complète de location de voitures comprenant un portail client pour les réservations et un tableau de bord administratif pour la gestion de la flotte et des clients.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
